@@ -1,3 +1,6 @@
+## Pipeline units aggregation scheme
+![](https://pasteboard.co/HH1FHUy.png)
+
 ## Engine
 Engine is highest unit in pipeline. This provide initialisation of OpenGL and contains *frames*.
 
